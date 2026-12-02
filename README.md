@@ -37,8 +37,23 @@ Set Up Primary Steps:
       - The first set of loaded datas are seen when scrolled to the bottom the data
          again fetches another set of data with next url 
 
+
    # ArticleDetails Screen 
       - The details screen opens on click of a list item in the list screen
       - This provides link to the full article reference page
       - Can swipe forward or back to view the next or previous
         article corrsepondingly.
+
+
+AppScreenShots
+
+### Articles List Screen
+![list screen](assets/screenshots/articles_list_page.jpeg)
+
+
+### Search Screen
+![Search Screen](assets/screenshots/articles_search_list_page.jpeg)
+
+### Article Detail Screen
+![Article Details](assets/screenshots/news_app_1.jpeg)
+![Article Details](assets/screenshots/news_detail_2.jpeg)

@@ -84,10 +84,10 @@ class _ArticlesPageState extends State<ArticlesPage> {
 
 
           NoInternetScreen(onTapAction: (){
-            ArticlesBloc(articlesRepository: ArticlesRepository()
-            ).add(GetArticlesEvent());
-            Navigator.pop(context);
-          })
+
+              ArticlesBloc(articlesRepository: ArticlesRepository()
+              ).add(GetArticlesEvent());
+            })
           ));
         }
 

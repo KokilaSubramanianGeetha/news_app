@@ -117,11 +117,11 @@ class _ArticleDetailPageState extends State<ArticleDetailPage> {
 
 
                   NoInternetScreen(onTapAction: (){
+
                     ArticlesBloc(
                       articlesRepository: ArticlesRepository()
 
                     ).add(GetArticlesEvent());
-                    Navigator.pop(context);
                   })
           ));
         }

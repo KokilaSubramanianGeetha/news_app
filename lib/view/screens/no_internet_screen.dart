@@ -1,5 +1,7 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:news/utils/text_widget.dart';
+import 'package:news/view_models/internet_conn_bloc/internet_connection_bloc.dart';
 
 
 /// no internet screen to display
@@ -21,11 +23,19 @@ class NoInternetScreen extends StatelessWidget {
           ),
 
 
+          leading:const SizedBox.shrink(),
+
           actions: <Widget> [
             IconButton(
-            onPressed: onTapAction,
+            onPressed: (){
+              if (context.read<InternetConnectionBloc>().state
+              is InternetConnected) {
+                onTapAction();
+                Navigator.of(context).pop();
+              }
+            },
             icon:const Icon(Icons.sync,
-              color:Colors.black,size: 20),
+              color:Colors.black,size: 25),
 
             )]
         ),
@@ -34,7 +44,7 @@ class NoInternetScreen extends StatelessWidget {
           child: Center(
             child:  Icon(
               Icons.wifi_off_outlined,
-              size: 100,
+              size: 300,
               
             ),
           ),
