@@ -45,15 +45,24 @@ Set Up Primary Steps:
         article corrsepondingly.
 
 
-AppScreenShots
+## App Screenshots
 
 ### Articles List Screen
-![list screen](assets/screenshots/articles_list_page.jpeg)
 
+<!--suppress ALL -->
+<p align="center">
+  <img src="assets/screenshots/articles_list_page.jpeg" alt="Articles List Screen" width="450">
+</p>
 
 ### Search Screen
-![Search Screen](assets/screenshots/articles_search_list_page.jpeg)
+
+<p align="center">
+  <img src="assets/screenshots/articles_search_list_page.jpeg" alt="Articles Search Screen" width="450">
+</p>
 
 ### Article Detail Screen
-![Article Details](assets/screenshots/news_app_1.jpeg)
-![Article Details](assets/screenshots/news_detail_2.jpeg)
+
+<p align="center">
+  <img src="assets/screenshots/news_app_1.jpeg" alt="Article Detail Screen" width="350">
+  <img src="assets/screenshots/news_detail_2.jpeg" alt="Article Detail Screen" width="350">
+</p>
