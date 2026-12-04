@@ -39,10 +39,9 @@ class NewsApp extends StatelessWidget {
     ),
   ],
   child: MaterialApp(
-
-    theme: ThemeData(
-      primaryColor: Colors.white
-    ),
+    theme: ThemeData.light(),
+    darkTheme: ThemeData.dark(),
+    themeMode: ThemeMode.system,
       /// home screen which launches on the device
       home: const ArticlesPage(),
     ));
